@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 2,
-  "latestVersionName": "1.1",
-  "apkUrl": "https://github.com/eng-whm/mediasaver-releases/releases/download/v1.1/MediaSaver-v1.1.apk",
-  "notesAr": "جديد: سجل التنزيلات — شاهد كل ما نزّلته وافتح أي ملف بضغطة واحدة",
-  "notesEn": "New: Download history — see everything you downloaded and open any file with one tap"
+  "latestVersionCode": 3,
+  "latestVersionName": "1.2",
+  "apkUrl": "https://github.com/eng-whm/mediasaver-releases/releases/download/v1.2/MediaSaver-v1.2.apk",
+  "notesAr": "جديد: التنزيل يستمر بالخلفية مع إشعار تقدم حتى لو أغلقت التطبيق — وتحسينات أخرى",
+  "notesEn": "New: Downloads continue in the background with a progress notification even if you close the app — plus other improvements"
 }
