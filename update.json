@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 1,
-  "latestVersionName": "1.0",
-  "apkUrl": "https://github.com/eng-whm/mediasaver-releases/releases/download/v1.0/MediaSaver-v1.0.apk",
-  "notesAr": "النسخة الأولى من MediaSaver",
-  "notesEn": "First release of MediaSaver"
+  "latestVersionCode": 2,
+  "latestVersionName": "1.1",
+  "apkUrl": "https://github.com/eng-whm/mediasaver-releases/releases/download/v1.1/MediaSaver-v1.1.apk",
+  "notesAr": "جديد: سجل التنزيلات — شاهد كل ما نزّلته وافتح أي ملف بضغطة واحدة",
+  "notesEn": "New: Download history — see everything you downloaded and open any file with one tap"
 }
