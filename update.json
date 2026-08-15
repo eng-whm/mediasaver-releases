@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 4,
-  "latestVersionName": "1.3",
-  "apkUrl": "https://github.com/eng-whm/mediasaver-releases/releases/download/v1.3/MediaSaver-v1.3.apk",
-  "notesAr": "تنبيه: هذه النسخة تتطلب تسجيل الدخول باسم مستخدم وكلمة سر. إن لم تكن تملك حسابًا، أبقِ نسختك الحالية.",
-  "notesEn": "Note: this version requires signing in with a username and password. If you don't have an account, keep your current version."
+  "latestVersionCode": 5,
+  "latestVersionName": "1.4",
+  "apkUrl": "https://github.com/eng-whm/mediasaver-releases/releases/download/v1.4/MediaSaver-v1.4.apk",
+  "notesAr": "إصلاح: بعض الفيديوهات كانت تنزل ثم لا تعمل وتظهر رسالة \"صيغة الفيديو غير مدعومة\" مع بقاء الصوت. الآن يُختار ترميز متوافق مع كل أجهزة أندرويد. أعد تنزيل أي فيديو لم يعمل سابقًا.",
+  "notesEn": "Fix: some videos downloaded but wouldn't play, showing \"video format not supported\" while audio worked. The app now picks a codec that every Android device can play. Re-download any video that failed before."
 }
